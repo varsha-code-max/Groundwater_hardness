@@ -36,4 +36,5 @@ if st.button("🔮 Predict"):
     except Exception as e:
         st.error(f"Error during prediction: {e}")
 
-st.caption("Created with ❤️ using Streamlit and Machine Learning")
+st.caption("Groundwater Hardness-Created by Sri Varshaa")
+
